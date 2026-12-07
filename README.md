@@ -153,14 +153,13 @@ Application conçue et développée par l'équipe **COR & CIE**.
     <td align="center" width="210" valign="top">
       <img src="docs/equipe/druck.jpg" width="120" height="120" alt="SAFOU-TCHICAYA Druck Georphany"><br>
       <b>SAFOU-TCHICAYA Druck Georphany</b><br>
-      <sub>Créateur &amp; développeur principal</sub><br>
+      <sub>Responsable de l'équipe · Créateur &amp; développeur principal</sub><br>
       <sub><code>alvindruck@gmail.com</code></sub>
     </td>
     <td align="center" width="210" valign="top">
-      <br><br><br>
+      <img src="docs/equipe/brice.jpg" width="120" height="120" alt="Brice Hermann Dzobala"><br>
       <b>Brice Hermann Dzobala</b><br>
-      <sub>Designer en chef de la plateforme</sub><br>
-      <sub><i>photo à venir</i></sub>
+      <sub>Designer en chef de la plateforme</sub>
     </td>
   </tr>
   <tr>
