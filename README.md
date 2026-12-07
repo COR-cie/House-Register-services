@@ -141,3 +141,40 @@ Les données persistent dans les volumes Docker `pgdata` (base) et `media` (piè
 ---
 
 **Support :** COR & Cie — Registre Foncier.
+
+---
+
+## 👥 Équipe — COR & CIE
+
+Application conçue et développée par l'équipe **COR & CIE**.
+
+<table>
+  <tr>
+    <td align="center" width="210" valign="top">
+      <img src="docs/equipe/druck.jpg" width="120" height="120" alt="SAFOU-TCHICAYA Druck Georphany"><br>
+      <b>SAFOU-TCHICAYA Druck Georphany</b><br>
+      <sub>Créateur &amp; développeur principal</sub><br>
+      <sub><code>alvindruck@gmail.com</code></sub>
+    </td>
+    <td align="center" width="210" valign="top">
+      <br><br><br>
+      <b>Brice Hermann Dzobala</b><br>
+      <sub>Designer en chef de la plateforme</sub><br>
+      <sub><i>photo à venir</i></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="210" valign="top">
+      <br><br><br>
+      <b>PENSE KIMPALOU Marvin</b><br>
+      <sub>Développeur-cartographe en chef</sub><br>
+      <sub><i>photo à venir</i></sub>
+    </td>
+    <td align="center" width="210" valign="top">
+      <br><br><br>
+      <b>Gisna</b><br>
+      <sub>Assurance qualité &amp; tests</sub><br>
+      <sub>Première testeuse et utilisatrice, de la création à la production</sub>
+    </td>
+  </tr>
+</table>
