@@ -122,14 +122,39 @@ docker compose up -d            # redémarrage
 
 Les données persistent dans les volumes Docker `pgdata` (base) et `media` (pièces).
 
-## 9. Sécurité & souveraineté
+## 9. Numérisation depuis un scanner (postes Windows)
+
+Pour numériser des pièces directement depuis un **scanner / imprimante multifonction
+Wi-Fi** vers la plateforme, chaque **poste Windows** relié au scanner installe la petite
+application **« Registre Foncier — Scan »**. (Les postes n'ont que les images Docker ; le
+pilotage du scanner, lui, doit tourner nativement sur Windows.)
+
+**Téléchargement** — récupérez la dernière version sur la page des *releases* de ce dépôt :
+
+➡️ **https://github.com/COR-cie/house-register-services/releases**
+
+Prenez la version la plus récente et téléchargez le fichier `RegistreFoncierScan-vX.Y.Z.exe`.
+
+**Installation (sur chaque poste relié à un scanner) :**
+
+1. Installer **NAPS2** (https://www.naps2.com) — il gère les scanners réseau (eSCL/WSD).
+2. Lancer **`RegistreFoncierScan-vX.Y.Z.exe`**. Une fenêtre s'ouvre et liste les scanners
+   détectés (bouton **Rafraîchir** pour relancer la recherche). **Laisser la fenêtre
+   ouverte** pendant l'utilisation — la **fermer arrête** le service de scan.
+3. Dans la plateforme : **Pièces justificatives → Numériser**, choisir le scanner détecté,
+   vérifier l'aperçu, nommer le document, puis **Enregistrer**.
+
+> Le programme tourne uniquement en local (`http://localhost:8723`) sur le poste relié au
+> scanner. Depuis un téléphone, utilisez plutôt l'option **« Téléphone »**.
+
+## 10. Sécurité & souveraineté
 
 - Déploiement **sur site** : les serveurs et les données restent chez vous.
 - Pièces **chiffrées au repos** ; l'État détient les données **et la clé**
   (`SECRET_KEY`).
 - Ne partagez jamais `.env` ni `certs/` (ignorés par Git dans ce dépôt).
 
-## 10. Dépannage
+## 11. Dépannage
 
 | Symptôme | Piste |
 |---|---|
@@ -137,6 +162,7 @@ Les données persistent dans les volumes Docker `pgdata` (base) et `media` (piè
 | Le web ne répond pas sur 443 | Vérifiez `certs/fullchain.pem` et `certs/privkey.pem`, puis `docker compose logs web`. |
 | `POSTGRES_PASSWORD` manquant | Renseignez-le dans `.env`. |
 | Après mise à jour, erreur au démarrage | `docker compose logs backend` (migrations). Restaurez la sauvegarde si nécessaire. |
+| Scanner « non détecté » (§ 9) | NAPS2 installé ? Scanner allumé et sur le **même Wi-Fi** ? Fenêtre **« Registre Foncier — Scan »** ouverte ? Cliquez **Rafraîchir**. |
 
 ---
 
